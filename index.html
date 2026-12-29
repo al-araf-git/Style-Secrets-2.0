@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Style Secrets 2.0 | Women's sunglasses, Narayanganj</title>
+  <meta name="description" content="Women's sunglasses and eyewear from Style Secrets 2.0 in Narayanganj, Bangladesh. Pick a frame and order by its code on Messenger or by phone.">
+  <meta name="theme-color" content="#ffa31a">
+  <meta property="og:title" content="Style Secrets 2.0">
+  <meta property="og:description" content="Women's sunglasses from Narayanganj. Pick a frame, send its code, order.">
+  <meta property="og:image" content="images/a12.jpg">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body class="bg-white font-sans text-lg leading-relaxed text-aubergine antialiased">
+  <a href="#frames" class="fixed top-3 left-3 z-[70] -translate-y-24 rounded-full bg-white px-5 py-3 font-semibold focus:translate-y-0">Skip to frames</a>
+
+  <!-- shapes shared by both pairs of glasses -->
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <defs>
+      <path id="lens" d="M70 92C170 70 380 72 500 104C520 110 526 128 522 150C512 240 480 330 410 372C340 410 210 408 150 366C90 322 62 220 50 128C47 108 52 96 70 92Z"/>
+      <g id="half"><path d="M70 92C170 70 380 72 500 104C520 110 526 128 522 150C512 240 480 330 410 372C340 410 210 408 150 366C90 322 62 220 50 128C47 108 52 96 70 92Z" fill="none" stroke="#3a1029" stroke-width="46" stroke-linejoin="round"/><path d="M52 190C10 150 -22 96 -30 40C-32 24 -20 20 -6 26C60 52 160 46 260 56L240 84L80 110Z"/></g>
+      <g id="halfsolid"><path d="M70 92C170 70 380 72 500 104C520 110 526 128 522 150C512 240 480 330 410 372C340 410 210 408 150 366C90 322 62 220 50 128C47 108 52 96 70 92Z" stroke="currentColor" stroke-width="46" stroke-linejoin="round"/><path d="M52 190C10 150 -22 96 -30 40C-32 24 -20 20 -6 26C60 52 160 46 260 56L240 84L80 110Z"/></g>
+      <clipPath id="clipL"><use href="#lens"/></clipPath>
+      <clipPath id="clipR"><use href="#lens" transform="translate(1200) scale(-1 1)"/></clipPath>
+      <linearGradient id="t-brown" x2="0" y2="1"><stop offset="0.1" stop-color="#a4623c"/><stop offset="1" stop-color="#ffd9b0"/></linearGradient><linearGradient id="t-grey" x2="0" y2="1"><stop offset="0.1" stop-color="#75708a"/><stop offset="1" stop-color="#d9d5e2"/></linearGradient><linearGradient id="t-black" x2="0" y2="1"><stop offset="0" stop-color="#55525f"/><stop offset="1" stop-color="#65616f"/></linearGradient><linearGradient id="t-rose" x2="0" y2="1"><stop offset="0.1" stop-color="#b8466a"/><stop offset="1" stop-color="#ffb9c8"/></linearGradient>
+    </defs>
+  </svg>
+
+  <!-- top bar -->
+  <header class="bar fixed inset-x-0 top-0 z-50">
+    <div class="mx-auto flex h-16 max-w-[90rem] items-center justify-between px-4 sm:h-20 sm:px-8 lg:px-12">
+      <a href="#top" class="flex items-center gap-2.5 sm:gap-3" aria-label="Style Secrets 2.0, back to top">
+        <svg viewBox="130 20 145 275" class="swoosh h-9 w-auto sm:h-10" aria-hidden="true"><path d="M205 60C150 80 135 150 165 180C195 215 260 215 262 285C285 255 290 225 268 198C240 165 185 150 178 115C172 92 185 75 205 60Z"/><path d="M215 28C235 45 222 62 200 78C182 90 175 105 182 120C190 100 235 85 236 58C236 42 228 34 215 28Z"/></svg>
+        <span class="text-xl leading-none font-bold whitespace-nowrap font-stretch-expanded max-[359px]:text-base sm:text-2xl">Style Secrets 2.0</span>
+      </a>
+      <nav class="hidden items-center gap-9 font-semibold md:flex" aria-label="Main">
+        <a class="py-2 decoration-3 underline-offset-8 hover:underline" href="#frames">Frames</a>
+        <a class="py-2 decoration-3 underline-offset-8 hover:underline" href="#lenses">Lenses</a>
+        <a class="hidden py-2 decoration-3 underline-offset-8 hover:underline lg:block" href="tel:+8801908114040">01908-114040</a>
+        <a class="flex items-center gap-2.5 rounded-full bg-aubergine py-3 pr-3 pl-5 text-white hover:bg-plum" href="#order">My picks <span data-count class="grid h-7 min-w-7 place-items-center rounded-full bg-marigold px-1.5 text-base leading-none font-bold text-aubergine">0</span></a>
+      </nav>
+      <div class="flex items-center gap-1 md:hidden">
+        <a href="#order" class="grid size-11 place-items-center" aria-label="My picks"><span data-count class="grid h-8 min-w-8 place-items-center rounded-full bg-aubergine px-2 text-base leading-none font-bold text-white">0</span></a>
+        <button id="menu" type="button" class="grid size-11 place-items-center" aria-expanded="false" aria-controls="sheet" aria-label="Menu"><span class="burger relative block h-[18px] w-7"><i></i><i></i></span></button>
+      </div>
+    </div>
+  </header>
+  <div id="sheet" class="sheet fixed inset-0 z-40 flex flex-col justify-between overflow-y-auto bg-satin px-5 pt-24 pb-8 md:hidden">
+    <ul class="display space-y-3 text-[clamp(2.6rem,14vw,4.5rem)]">
+      <li style="--i:0"><a class="block py-1" href="#frames">Frames</a></li>
+      <li style="--i:1"><a class="block py-1" href="#lenses">Lenses</a></li>
+      <li style="--i:2"><a class="block py-1" href="#order">Order</a></li>
+    </ul>
+    <ul class="mt-10 space-y-3 font-semibold">
+      <li style="--i:3"><a class="block rounded-full bg-aubergine px-6 py-4 text-center text-white" href="tel:+8801908114040">Call 01908-114040</a></li>
+      <li style="--i:4"><a class="block rounded-full bg-white px-6 py-4 text-center" href="https://www.facebook.com/profile.php?id=100087104097444" target="_blank" rel="noopener">Visit us on Facebook</a></li>
+    </ul>
+  </div>
+
+  <main id="top">
+    <!-- hero -->
+    <section class="relative flex min-h-svh flex-col overflow-hidden bg-marigold pt-16 sm:pt-20">
+      <div class="flex flex-1 items-center justify-center py-8 md:py-6">
+        <svg id="specs" class="specs shrink-0" viewBox="-40 0 1280 450" role="img" aria-label="A giant pair of sunglasses with a different Style Secrets frame in each lens">
+          <g class="shade"><g class="shade-in"><g class="all" fill="#f08800" color="#f08800"><use href="#halfsolid"/><use href="#halfsolid" transform="translate(1200) scale(-1 1)"/><path d="M520 128Q600 92 680 128V176Q600 136 520 176Z"/></g></g></g>
+          <g class="drop"><g class="all">
+            <g clip-path="url(#clipL)" data-lens-slot="L"><image class="photo" x="-25" y="-20" width="620" height="560" preserveAspectRatio="xMidYMid slice" href="images/a12.jpg"/><g><use class="tint" href="#lens" fill="url(#t-brown)" opacity=".22"/></g><rect class="lid" x="35" y="60" width="500" height="350" fill="#3a1029"/></g>
+            <g clip-path="url(#clipR)" data-lens-slot="R"><image class="photo" x="605" y="-20" width="620" height="560" preserveAspectRatio="xMidYMid slice" href="images/b19.jpg"/><g transform="translate(1200) scale(-1 1)"><use class="tint" href="#lens" fill="url(#t-brown)" opacity=".22"/></g><rect class="lid" x="665" y="60" width="500" height="350" fill="#3a1029"/></g>
+            <g clip-path="url(#clipL)"><path class="glint" d="M0 0H70L-70 450H-140ZM100 0H124L-16 450H-40Z" fill="#fff" opacity=".6"/></g>
+            <g clip-path="url(#clipR)"><g transform="translate(640)"><path class="glint" d="M0 0H70L-70 450H-140ZM100 0H124L-16 450H-40Z" fill="#fff" opacity=".6"/></g></g>
+            <g fill="#3a1029"><use href="#half"/><use href="#half" transform="translate(1200) scale(-1 1)"/><path d="M520 128Q600 92 680 128V176Q600 136 520 176Z"/></g><g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5" opacity=".55"><path d="M60 66Q250 40 470 74"/><path d="M1140 66Q1000 46 880 56"/></g><g fill="#ffd98a"><circle cx="30" cy="92" r="6"/><circle cx="30" cy="114" r="6"/><circle cx="1170" cy="92" r="6"/><circle cx="1170" cy="114" r="6"/></g>
+          </g></g>
+        </svg>
+      </div>
+      <div class="relative mx-auto grid w-full max-w-[90rem] items-end gap-5 px-4 pb-8 sm:px-8 md:grid-cols-[1.5fr_1fr] md:gap-12 md:pb-12 lg:px-12">
+        <h1 class="display text-[clamp(3.1rem,15.5vw,5.2rem)] md:text-[clamp(4rem,8vw,8rem)]">
+          <span class="rise block"><span style="--i:0">Keep them</span></span>
+          <span class="rise block"><span style="--i:1">guessing.</span></span>
+        </h1>
+        <div class="md:pb-3">
+          <p class="max-w-[34ch] text-xl leading-snug font-medium md:text-2xl md:leading-snug">Women's sunglasses from Narayanganj. Every frame has a code. Send us the ones you like.</p>
+          <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
+            <a href="#frames" class="rounded-full bg-aubergine px-7 py-4 font-semibold text-white hover:bg-plum">See the frames</a>
+            <button id="next" type="button" class="py-3 text-left font-semibold underline decoration-2 underline-offset-4">Showing <span id="nowL">A12</span> and <span id="nowR">B19</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- frames -->
+    <section id="frames" class="mx-auto max-w-[90rem] px-4 pt-20 pb-24 sm:px-8 md:pt-32 md:pb-36 lg:px-12">
+      <div class="grid gap-6 lg:grid-cols-[1.4fr_1fr] lg:items-end">
+        <h2 class="display text-[clamp(2rem,11vw,5rem)] lg:text-[min(6.2vw,6rem)]">Seen on a real face</h2>
+        <p class="max-w-[46ch] lg:justify-self-end">These are our own photos, so you can judge the size before you buy. Pick as many as you like, then send us the codes in one message.</p>
+      </div>
+      <div class="-mx-4 mt-10 flex gap-2.5 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0" role="group" aria-label="Filter by lens colour">
+          <button type="button" class="filter flex shrink-0 items-center rounded-full bg-blush px-5 py-3 font-semibold hover:bg-satin" data-lens="all" aria-pressed="true">All 13</button>
+          <button type="button" class="filter brown flex shrink-0 items-center gap-2.5 rounded-full bg-blush py-3 pr-5 pl-4 font-semibold hover:bg-satin" data-lens="brown" aria-pressed="false"><span class="chip h-5 w-7 ring-1 ring-white/40"></span>Brown fade</button>
+          <button type="button" class="filter grey flex shrink-0 items-center gap-2.5 rounded-full bg-blush py-3 pr-5 pl-4 font-semibold hover:bg-satin" data-lens="grey" aria-pressed="false"><span class="chip h-5 w-7 ring-1 ring-white/40"></span>Grey fade</button>
+          <button type="button" class="filter black flex shrink-0 items-center gap-2.5 rounded-full bg-blush py-3 pr-5 pl-4 font-semibold hover:bg-satin" data-lens="black" aria-pressed="false"><span class="chip h-5 w-7 ring-1 ring-white/40"></span>Solid black</button>
+          <button type="button" class="filter rose flex shrink-0 items-center gap-2.5 rounded-full bg-blush py-3 pr-5 pl-4 font-semibold hover:bg-satin" data-lens="rose" aria-pressed="false"><span class="chip h-5 w-7 ring-1 ring-white/40"></span>Rose fade</button>
+      </div>
+      <p id="status" class="sr-only" aria-live="polite"></p>
+      <ul id="grid" class="mt-8 grid grid-flow-dense grid-cols-2 gap-x-3 gap-y-9 sm:gap-x-5 sm:gap-y-12 lg:grid-cols-4">
+        <li id="a12" data-code="A12" data-lens="brown" class="card brown wide scroll-mt-28">
+          <div class="tile lens-shape relative overflow-hidden bg-satin">
+            <img src="images/a12.jpg" alt="Woman wearing A12: oversized, squared-off corners, brown fade lenses" loading="lazy" width="860" height="955"><img class="alt" src="images/a12-2.jpg" alt="" loading="lazy" width="860" height="955">
+            <span class="lid"></span>
+            <button type="button" class="turn absolute right-3 top-3 z-10 rounded-full bg-white/90 px-3.5 py-2 text-sm font-semibold text-aubergine hover:bg-white" aria-label="See A12 from another angle">Turn</button>
+          </div>
+          <div class="flex items-start justify-between gap-2 pt-3 sm:pt-4">
+            <div class="min-w-0">
+              <h3 class="text-2xl leading-none font-extrabold font-stretch-expanded sm:text-3xl">A12</h3>
+              <p class="mt-1 text-[0.95rem] leading-snug text-plum sm:text-base">Oversized, squared-off corners</p>
+            </div>
+            <button type="button" class="pick shrink-0 rounded-full bg-aubergine px-4 py-2.5 text-[0.95rem] font-semibold text-white hover:bg-plum sm:px-5" aria-pressed="false" aria-label="Pick A12">Pick</button>
+          </div>
+        </li>
+        <li id="a21" data-code="A21" data-lens="grey" class="card grey scroll-mt-28">
+          <div class="tile lens-shape relative overflow-hidden bg-satin">
+            <img src="images/a21.jpg" alt="Woman wearing A21: white cat-eye, grey fade lenses" loading="lazy" width="860" height="955">
+            <span class="lid"></span>
+          </div>
+          <div class="flex items-start justify-between gap-2 pt-3 sm:pt-4">
+            <div class="min-w-0">
+              <h3 class="text-2xl leading-none font-extrabold font-stretch-expanded sm:text-3xl">A21</h3>
+              <p class="mt-1 text-[0.95rem] leading-snug text-plum sm:text-base">White cat-eye</p>
+            </div>
+            <button type="button" class="pick shrink-0 rounded-full bg-aubergine px-4 py-2.5 text-[0.95rem] font-semibold text-white hover:bg-plum sm:px-5" aria-pressed="false" aria-label="Pick A21">Pick</button>
+          </div>
+        </li>
+        <li id="b19" data-code="B19" data-lens="grey" class="card grey scroll-mt-28">
+          <div class="tile lens-shape relative overflow-hidden bg-satin">
+            <img src="images/b19.jpg" alt="Woman wearing B19: big square, metal on the arm, grey fade lenses" loading="lazy" width="860" height="955"><img class="alt" src="images/b19-2.jpg" alt="" loading="lazy" width="860" height="955">
+            <span class="lid"></span>
+            <button type="button" class="turn absolute right-3 top-3 z-10 rounded-full bg-white/90 px-3.5 py-2 text-sm font-semibold text-aubergine hover:bg-white" aria-label="See B19 from another angle">Turn</button>
+          </div>
+          <div class="flex items-start justify-between gap-2 pt-3 sm:pt-4">
+            <div class="min-w-0">
+              <h3 class="text-2xl leading-none font-extrabold font-stretch-expanded sm:text-3xl">B19</h3>
+              <p class="mt-1 text-[0.95rem] leading-snug text-plum sm:text-base">Big square, metal on the arm</p>
+            </div>
+            <button type="button" class="pick shrink-0 rounded-full bg-aubergine px-4 py-2.5 text-[0.95rem] font-semibold text-white hover:bg-plum sm:px-5" aria-pressed="false" aria-label="Pick B19">Pick</button>
+          </div>
+        </li>
+        <li id="d29" data-code="D29" data-lens="rose" class="card rose wide scroll-mt-28">
+          <div class="tile lens-shape relative overflow-hidden bg-satin">
+            <img src="images/d29.jpg" alt="Woman wearing D29: clear pink rim, pink arms, rose fade lenses" loading="lazy" width="860" height="955">
+            <span class="lid"></span>
+          </div>
+          <div class="flex items-start justify-between gap-2 pt-3 sm:pt-4">
+            <div class="min-w-0">
+              <h3 class="text-2xl leading-none font-extrabold font-stretch-expanded sm:text-3xl">D29</h3>
+              <p class="mt-1 text-[0.95rem] leading-snug text-plum sm:text-base">Clear pink rim, pink arms</p>
+            </div>
+            <button type="button" class="pick shrink-0 rounded-full bg-aubergine px-4 py-2.5 text-[0.95rem] font-semibold text-white hover:bg-plum sm:px-5" aria-pressed="false" aria-label="Pick D29">Pick</button>
+          </div>
+        </li>
+        <li id="d15" data-code="D15" data-lens="black" class="card black scroll-mt-28">
+          <div class="tile lens-shape relative overflow-hidden bg-satin">
+            <img src="images/d15.jpg" alt="Woman wearing D15: chunky square, solid black lenses" loading="lazy" width="860" height="955"><img class="alt" src="images/d15-2.jpg" alt="" loading="lazy" width="860" height="955">
+            <span class="lid"></span>
+            <button type="button" class="turn absolute right-3 top-3 z-10 rounded-full bg-white/90 px-3.5 py-2 text-sm font-semibold text-aubergine hover:bg-white" aria-label="See D15 from another angle">Turn</button>
+          </div>
+          <div class="flex items-start justify-between gap-2 pt-3 sm:pt-4">
+            <div class="min-w-0">
+              <h3 class="text-2xl leading-none font-extrabold font-stretch-expanded sm:text-3xl">D15</h3>
+              <p class="mt-1 text-[0.95rem] leading-snug text-plum sm:text-base">Chunky square</p>
+            </div>
+            <button type="button" class="pick shrink-0 rounded-full bg-aubergine px-4 py-2.5 text-[0.95rem] font-semibold text-white hover:bg-plum sm:px-5" aria-pressed="false" aria-label="Pick D15">Pick</button>
+          </div>
+        </li>
+        <li id="a22" data-code="A22" data-lens="grey" class="card grey scroll-mt-28">
+          <div class="tile lens-shape relative overflow-hidden bg-satin">
+            <img src="images/a22.jpg" alt="Woman wearing A22: sharp angular cat-eye, grey fade lenses" loading="lazy" width="860" height="955"><img class="alt" src="images/a22-2.jpg" alt="" loading="lazy" width="860" height="955">
+            <span class="lid"></span>
+            <button type="button" class="turn absolute right-3 top-3 z-10 rounded-full bg-white/90 px-3.5 py-2 text-sm font-semibold text-aubergine hover:bg-white" aria-label="See A22 from another angle">Turn</button>
+          </div>
+          <div class="flex items-start justify-between gap-2 pt-3 sm:pt-4">
+            <div class="min-w-0">
+              <h3 class="text-2xl leading-none font-extrabold font-stretch-expanded sm:text-3xl">A22</h3>
+              <p class="mt-1 text-[0.95rem] leading-snug text-plum sm:text-base">Sharp angular cat-eye</p>
+            </div>
+            <button type="button" class="pick shrink-0 rounded-full bg-aubergine px-4 py-2.5 text-[0.95rem] font-semibold text-white hover:bg-plum sm:px-5" aria-pressed="false" aria-label="Pick A22">Pick</button>
+          </div>
+        </li>
+        <li id="b12" data-code="B12" data-lens="brown" class="card brown wide scroll-mt-28">
+          <div class="tile lens-shape relative overflow-hidden bg-satin">
+            <img src="images/b12.jpg" alt="Woman wearing B12: soft square, tortoise arms, brown fade lenses" loading="lazy" width="860" height="955"><img class="alt" src="images/b12-2.jpg" alt="" loading="lazy" width="860" height="955">
+            <span class="lid"></span>
+            <button type="button" class="turn absolute right-3 top-3 z-10 rounded-full bg-white/90 px-3.5 py-2 text-sm font-semibold text-aubergine hover:bg-white" aria-label="See B12 from another angle">Turn</button>
+          </div>
+          <div class="flex items-start justify-between gap-2 pt-3 sm:pt-4">
+            <div class="min-w-0">
+              <h3 class="text-2xl leading-none font-extrabold font-stretch-expanded sm:text-3xl">B12</h3>
+              <p class="mt-1 text-[0.95rem] leading-snug text-plum sm:text-base">Soft square, tortoise arms</p>
+            </div>
+            <button type="button" class="pick shrink-0 rounded-full bg-aubergine px-4 py-2.5 text-[0.95rem] font-semibold text-white hover:bg-plum sm:px-5" aria-pressed="false" aria-label="Pick B12">Pick</button>
+          </div>
+        </li>
+        <li id="d59" data-code="D59" data-lens="rose" class="card rose scroll-mt-28">
+          <div class="tile lens-shape relative overflow-hidden bg-satin">
+            <img src="images/d59.jpg" alt="Woman wearing D59: wide, cut corners, rose fade lenses" loading="lazy" width="860" height="955">
+            <span class="lid"></span>
+          </div>
+          <div class="flex items-start justify-between gap-2 pt-3 sm:pt-4">
+            <div class="min-w-0">
+              <h3 class="text-2xl leading-none font-extrabold font-stretch-expanded sm:text-3xl">D59</h3>
+              <p class="mt-1 text-[0.95rem] leading-snug text-plum sm:text-base">Wide, cut corners</p>
+            </div>
+            <button type="button" class="pick shrink-0 rounded-full bg-aubergine px-4 py-2.5 text-[0.95rem] font-semibold text-white hover:bg-plum sm:px-5" aria-pressed="false" aria-label="Pick D59">Pick</button>
+          </div>
+        </li>
+        <li id="b7" data-code="B7" data-lens="black" class="card black scroll-mt-28">
+          <div class="tile lens-shape relative overflow-hidden bg-satin">
+            <img src="images/b7.jpg" alt="Woman wearing B7: large, thick rim, solid black lenses" loading="lazy" width="860" height="955">
+            <span class="lid"></span>
+          </div>
+          <div class="flex items-start justify-between gap-2 pt-3 sm:pt-4">
+            <div class="min-w-0">
+              <h3 class="text-2xl leading-none font-extrabold font-stretch-expanded sm:text-3xl">B7</h3>
+              <p class="mt-1 text-[0.95rem] leading-snug text-plum sm:text-base">Large, thick rim</p>
+            </div>
+            <button type="button" class="pick shrink-0 rounded-full bg-aubergine px-4 py-2.5 text-[0.95rem] font-semibold text-white hover:bg-plum sm:px-5" aria-pressed="false" aria-label="Pick B7">Pick</button>
+          </div>
+        </li>
+        <li id="a33" data-code="A33" data-lens="brown" class="card brown scroll-mt-28">
+          <div class="tile lens-shape relative overflow-hidden bg-satin">
+            <img src="images/a33.jpg" alt="Woman wearing A33: slim cat-eye, brown fade lenses" loading="lazy" width="860" height="955">
+            <span class="lid"></span>
+          </div>
+          <div class="flex items-start justify-between gap-2 pt-3 sm:pt-4">
+            <div class="min-w-0">
+              <h3 class="text-2xl leading-none font-extrabold font-stretch-expanded sm:text-3xl">A33</h3>
+              <p class="mt-1 text-[0.95rem] leading-snug text-plum sm:text-base">Slim cat-eye</p>
+            </div>
+            <button type="button" class="pick shrink-0 rounded-full bg-aubergine px-4 py-2.5 text-[0.95rem] font-semibold text-white hover:bg-plum sm:px-5" aria-pressed="false" aria-label="Pick A33">Pick</button>
+          </div>
+        </li>
+        <li id="d5" data-code="D5" data-lens="black" class="card black scroll-mt-28">
+          <div class="tile lens-shape relative overflow-hidden bg-satin">
+            <img src="images/d5.jpg" alt="Woman wearing D5: curved top, gold at the hinge, solid black lenses" loading="lazy" width="860" height="955">
+            <span class="lid"></span>
+          </div>
+          <div class="flex items-start justify-between gap-2 pt-3 sm:pt-4">
+            <div class="min-w-0">
+              <h3 class="text-2xl leading-none font-extrabold font-stretch-expanded sm:text-3xl">D5</h3>
+              <p class="mt-1 text-[0.95rem] leading-snug text-plum sm:text-base">Curved top, gold at the hinge</p>
+            </div>
+            <button type="button" class="pick shrink-0 rounded-full bg-aubergine px-4 py-2.5 text-[0.95rem] font-semibold text-white hover:bg-plum sm:px-5" aria-pressed="false" aria-label="Pick D5">Pick</button>
+          </div>
+        </li>
+        <li id="d11" data-code="D11" data-lens="brown" class="card brown scroll-mt-28">
+          <div class="tile lens-shape relative overflow-hidden bg-satin">
+            <img src="images/d11.jpg" alt="Woman wearing D11: seventies rectangle, brown fade lenses" loading="lazy" width="860" height="955">
+            <span class="lid"></span>
+          </div>
+          <div class="flex items-start justify-between gap-2 pt-3 sm:pt-4">
+            <div class="min-w-0">
+              <h3 class="text-2xl leading-none font-extrabold font-stretch-expanded sm:text-3xl">D11</h3>
+              <p class="mt-1 text-[0.95rem] leading-snug text-plum sm:text-base">Seventies rectangle</p>
+            </div>
+            <button type="button" class="pick shrink-0 rounded-full bg-aubergine px-4 py-2.5 text-[0.95rem] font-semibold text-white hover:bg-plum sm:px-5" aria-pressed="false" aria-label="Pick D11">Pick</button>
+          </div>
+        </li>
+        <li id="a11" data-code="A11" data-lens="brown" class="card brown scroll-mt-28">
+          <div class="tile lens-shape relative overflow-hidden bg-satin">
+            <img src="images/a11.jpg" alt="Woman wearing A11: deep square, wide arms, brown fade lenses" loading="lazy" width="860" height="955">
+            <span class="lid"></span>
+          </div>
+          <div class="flex items-start justify-between gap-2 pt-3 sm:pt-4">
+            <div class="min-w-0">
+              <h3 class="text-2xl leading-none font-extrabold font-stretch-expanded sm:text-3xl">A11</h3>
+              <p class="mt-1 text-[0.95rem] leading-snug text-plum sm:text-base">Deep square, wide arms</p>
+            </div>
+            <button type="button" class="pick shrink-0 rounded-full bg-aubergine px-4 py-2.5 text-[0.95rem] font-semibold text-white hover:bg-plum sm:px-5" aria-pressed="false" aria-label="Pick A11">Pick</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- lenses -->
+    <section id="lenses" class="on-dark bg-aubergine text-white">
+      <div class="mx-auto grid max-w-[90rem] gap-6 px-4 pt-20 pb-10 sm:px-8 md:pt-28 lg:grid-cols-[1.4fr_1fr] lg:items-end md:pb-14 lg:px-12">
+        <h2 class="display text-[clamp(2rem,11vw,5rem)] lg:text-[min(6.2vw,6rem)]">Midday on the Shitalakshya</h2>
+        <p class="max-w-[46ch] lg:justify-self-end">Drag the glasses across the river to see what each lens colour does to the glare. It's a drawing, so treat it as a guide to the colour.</p>
+      </div>
+      <div class="relative h-[34rem] overflow-hidden sm:h-[38rem] lg:h-[46rem]">
+        <svg id="river" class="still absolute inset-0 h-full w-full" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="group" aria-label="River scene with boats and drying cloth">
+          <defs>
+            <mask id="hole" maskUnits="userSpaceOnUse" x="0" y="0" width="1600" height="900"><rect width="1600" height="900" fill="#fff"/><g data-follow fill="#000"><use href="#lens"/><use href="#lens" transform="translate(1200) scale(-1 1)"/></g></mask>
+            <radialGradient id="sun" gradientUnits="userSpaceOnUse" cx="905" cy="150" r="900"><stop stop-color="#fffbe6"/><stop offset=".25" stop-color="#fff6d0" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity=".34"/></radialGradient>
+          </defs>
+          <g aria-hidden="true"><rect width="1600" height="900" fill="#7fd0e6"/><rect y="150" width="1600" height="420" fill="#a5dfea"/><rect y="290" width="1600" height="280" fill="#d3f0ee"/>
+        <circle cx="905" cy="150" r="78" fill="#ffd53d"/>
+        <g fill="#c7705a"><path d="M90 470V330H250V470zM270 470V250H296V470zM1240 470V350H1430V470zM1450 470V230H1478V470zM1500 470V300H1524V470z"/></g><g fill="#e79a7c"><path d="M250 470V370H400V470zM1100 470V390H1240V470z"/></g>
+        <path d="M0 470Q120 400 260 446T560 430T900 440T1200 420T1600 440V560H0Z" fill="#3f9a57"/>
+        <g transform="translate(330 500)"><path d="M-5 0Q4 -95.0 -3 -190H5Q13 -95.0 7 0Z" fill="#5b4327"/><g transform="translate(1 -190) scale(1.1)" fill="#1f6b43"><path d="M0 0Q-40 -34 -84 6Q-32.0 -18 0 0Z"/><path d="M0 0Q-26 -52 -66 -34Q-20.8 -36 0 0Z"/><path d="M0 0Q8 -60 30 -62Q6.4 -44 0 0Z"/><path d="M0 0Q40 -44 80 -14Q32.0 -28 0 0Z"/><path d="M0 0Q36 -20 72 30Q28.8 -4 0 0Z"/><path d="M0 0Q-34 -10 -62 40Q-27.200000000000003 6 0 0Z"/></g></g><g transform="translate(395 510)"><path d="M-5 0Q4 -65.0 -3 -130H5Q13 -65.0 7 0Z" fill="#5b4327"/><g transform="translate(1 -130) scale(0.85)" fill="#1f6b43"><path d="M0 0Q-40 -34 -84 6Q-32.0 -18 0 0Z"/><path d="M0 0Q-26 -52 -66 -34Q-20.8 -36 0 0Z"/><path d="M0 0Q8 -60 30 -62Q6.4 -44 0 0Z"/><path d="M0 0Q40 -44 80 -14Q32.0 -28 0 0Z"/><path d="M0 0Q36 -20 72 30Q28.8 -4 0 0Z"/><path d="M0 0Q-34 -10 -62 40Q-27.200000000000003 6 0 0Z"/></g></g><g transform="translate(1290 505)"><path d="M-5 0Q4 -105.0 -3 -210H5Q13 -105.0 7 0Z" fill="#5b4327"/><g transform="translate(1 -210) scale(1.15)" fill="#1f6b43"><path d="M0 0Q-40 -34 -84 6Q-32.0 -18 0 0Z"/><path d="M0 0Q-26 -52 -66 -34Q-20.8 -36 0 0Z"/><path d="M0 0Q8 -60 30 -62Q6.4 -44 0 0Z"/><path d="M0 0Q40 -44 80 -14Q32.0 -28 0 0Z"/><path d="M0 0Q36 -20 72 30Q28.8 -4 0 0Z"/><path d="M0 0Q-34 -10 -62 40Q-27.200000000000003 6 0 0Z"/></g></g><g transform="translate(1360 512)"><path d="M-5 0Q4 -75.0 -3 -150H5Q13 -75.0 7 0Z" fill="#5b4327"/><g transform="translate(1 -150) scale(0.9)" fill="#1f6b43"><path d="M0 0Q-40 -34 -84 6Q-32.0 -18 0 0Z"/><path d="M0 0Q-26 -52 -66 -34Q-20.8 -36 0 0Z"/><path d="M0 0Q8 -60 30 -62Q6.4 -44 0 0Z"/><path d="M0 0Q40 -44 80 -14Q32.0 -28 0 0Z"/><path d="M0 0Q36 -20 72 30Q28.8 -4 0 0Z"/><path d="M0 0Q-34 -10 -62 40Q-27.200000000000003 6 0 0Z"/></g></g><g transform="translate(1080 480)"><path d="M-5 0Q4 -60.0 -3 -120H5Q13 -60.0 7 0Z" fill="#5b4327"/><g transform="translate(1 -120) scale(0.8)" fill="#1f6b43"><path d="M0 0Q-40 -34 -84 6Q-32.0 -18 0 0Z"/><path d="M0 0Q-26 -52 -66 -34Q-20.8 -36 0 0Z"/><path d="M0 0Q8 -60 30 -62Q6.4 -44 0 0Z"/><path d="M0 0Q40 -44 80 -14Q32.0 -28 0 0Z"/><path d="M0 0Q36 -20 72 30Q28.8 -4 0 0Z"/><path d="M0 0Q-34 -10 -62 40Q-27.200000000000003 6 0 0Z"/></g></g>
+        <path d="M0 508Q400 480 800 500T1600 492V570H0Z" fill="#e8c98a"/>
+        <path d="M420 520V360M700 520V360M960 520V360M1185 520V360" stroke="#5b4327" stroke-width="8" stroke-linecap="round"/><path d="M420 370H1185" stroke="#5b4327" stroke-width="3"/>
+        <g><path class="cloth" d="M430 372h44v96q-11.0 -10 -22.0 0t-22.0 0z" fill="#e8336d"/><path class="cloth" d="M481 372h58v120q-14.5 -10 -29.0 0t-29.0 0z" fill="#ffb01f"/><path class="cloth" d="M546 372h38v84q-9.5 -10 -19.0 0t-19.0 0z" fill="#1899a8"/><path class="cloth" d="M591 372h66v108q-16.5 -10 -33.0 0t-33.0 0z" fill="#fff4e6"/><path class="cloth" d="M664 372h50v132q-12.5 -10 -25.0 0t-25.0 0z" fill="#f26a1b"/><path class="cloth" d="M721 372h44v96q-11.0 -10 -22.0 0t-22.0 0z" fill="#7a2a8c"/><path class="cloth" d="M772 372h58v120q-14.5 -10 -29.0 0t-29.0 0z" fill="#e8336d"/><path class="cloth" d="M837 372h38v84q-9.5 -10 -19.0 0t-19.0 0z" fill="#2f8f4e"/><path class="cloth" d="M882 372h66v108q-16.5 -10 -33.0 0t-33.0 0z" fill="#ffd0dc"/><path class="cloth" d="M955 372h50v132q-12.5 -10 -25.0 0t-25.0 0z" fill="#ffb01f"/><path class="cloth" d="M1012 372h44v96q-11.0 -10 -22.0 0t-22.0 0z" fill="#1899a8"/><path class="cloth" d="M1063 372h58v120q-14.5 -10 -29.0 0t-29.0 0z" fill="#e8336d"/><path class="cloth" d="M1128 372h38v84q-9.5 -10 -19.0 0t-19.0 0z" fill="#fff4e6"/><path class="cloth" d="M1173 372h66v108q-16.5 -10 -33.0 0t-33.0 0z" fill="#f26a1b"/></g>
+        <rect y="548" width="1600" height="352" fill="#25a0ad"/><rect y="660" width="1600" height="240" fill="#1a8b9c"/><rect y="780" width="1600" height="120" fill="#117789"/>
+        <g><rect class="ripple" x="623" y="566" width="52" height="4" rx="4" fill="#fff" opacity="0.55"/><rect class="ripple" x="1293" y="575" width="51" height="4" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="1057" y="584" width="53" height="4" rx="4" fill="#fff" opacity="0.55"/><rect class="ripple" x="1153" y="593" width="51" height="4" rx="4" fill="#fff" opacity="0.8"/><rect class="ripple" x="399" y="602" width="52" height="4" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="848" y="611" width="76" height="4" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="452" y="620" width="55" height="5" rx="4" fill="#fff" opacity="0.8"/><rect class="ripple" x="829" y="629" width="53" height="5" rx="4" fill="#fff" opacity="0.8"/><rect class="ripple" x="213" y="638" width="64" height="5" rx="4" fill="#fff" opacity="0.8"/><rect class="ripple" x="1244" y="647" width="87" height="5" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="1141" y="656" width="87" height="5" rx="4" fill="#fff" opacity="0.55"/><rect class="ripple" x="61" y="665" width="112" height="5" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="55" y="674" width="67" height="5" rx="4" fill="#fff" opacity="0.55"/><rect class="ripple" x="818" y="683" width="68" height="6" rx="4" fill="#fff" opacity="0.8"/><rect class="ripple" x="201" y="692" width="123" height="6" rx="4" fill="#fff" opacity="0.55"/><rect class="ripple" x="1107" y="701" width="73" height="6" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="1151" y="710" width="123" height="6" rx="4" fill="#fff" opacity="0.8"/><rect class="ripple" x="344" y="719" width="97" height="6" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="1081" y="728" width="141" height="6" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="1115" y="737" width="57" height="6" rx="4" fill="#fff" opacity="0.8"/><rect class="ripple" x="381" y="746" width="113" height="7" rx="4" fill="#fff" opacity="0.8"/><rect class="ripple" x="1048" y="755" width="104" height="7" rx="4" fill="#fff" opacity="0.55"/><rect class="ripple" x="913" y="764" width="124" height="7" rx="4" fill="#fff" opacity="0.55"/><rect class="ripple" x="700" y="773" width="88" height="7" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="328" y="782" width="139" height="7" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="127" y="791" width="123" height="7" rx="4" fill="#fff" opacity="0.55"/><rect class="ripple" x="1035" y="800" width="176" height="8" rx="4" fill="#fff" opacity="0.55"/><rect class="ripple" x="1453" y="809" width="164" height="8" rx="4" fill="#fff" opacity="0.55"/><rect class="ripple" x="1207" y="818" width="68" height="8" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="1008" y="827" width="157" height="8" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="1510" y="836" width="137" height="8" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="961" y="845" width="157" height="8" rx="4" fill="#fff" opacity="0.35"/><rect class="ripple" x="1328" y="854" width="69" height="8" rx="4" fill="#fff" opacity="0.8"/><rect class="ripple" x="1133" y="863" width="130" height="9" rx="4" fill="#fff" opacity="0.55"/><rect class="ripple" x="1383" y="872" width="139" height="9" rx="4" fill="#fff" opacity="0.8"/><rect class="ripple" x="977" y="881" width="198" height="9" rx="4" fill="#fff" opacity="0.55"/></g>
+        <g transform="translate(1010 640) scale(0.72)"><g class="boat b2">
+      <path d="M-190 -34Q-120 22 0 24T200 -52Q150 58 0 60T-190 -34Z" fill="#4a1f1a"/><path d="M-176 -24Q-110 24 0 26T188 -40" fill="none" stroke="#ffb01f" stroke-width="6"/>
+      <path d="M-92 14Q-88 -66 -8 -66T78 14Q-8 32 -92 14Z" fill="#f26a1b"/><path d="M-62 18Q-58 -58 -30 -63M-22 22Q-20 -66 -6 -66M24 21Q26 -54 18 -63" fill="none" stroke="#3a1029" stroke-opacity=".35" stroke-width="5"/>
+      <path d="M118 -2L112 -58Q124 -72 136 -58L138 -8Z" fill="#fff4e6"/><circle cx="125" cy="-78" r="13" fill="#6b3a22"/><path d="M132 -48L186 74" stroke="#3a1029" stroke-width="6" stroke-linecap="round"/></g></g><g transform="translate(690 745) scale(1.15)"><g class="boat ">
+      <path d="M-190 -34Q-120 22 0 24T200 -52Q150 58 0 60T-190 -34Z" fill="#4a1f1a"/><path d="M-176 -24Q-110 24 0 26T188 -40" fill="none" stroke="#ffb01f" stroke-width="6"/>
+      <path d="M-92 14Q-88 -66 -8 -66T78 14Q-8 32 -92 14Z" fill="#e8336d"/><path d="M-62 18Q-58 -58 -30 -63M-22 22Q-20 -66 -6 -66M24 21Q26 -54 18 -63" fill="none" stroke="#3a1029" stroke-opacity=".35" stroke-width="5"/>
+      <path d="M118 -2L112 -58Q124 -72 136 -58L138 -8Z" fill="#fff4e6"/><circle cx="125" cy="-78" r="13" fill="#6b3a22"/><path d="M132 -48L186 74" stroke="#3a1029" stroke-width="6" stroke-linecap="round"/></g></g></g>
+          <rect width="1600" height="900" fill="url(#sun)" mask="url(#hole)"/>
+          <g id="wear" class="wearable" data-follow tabindex="0" role="application" aria-label="Sunglasses. Move them with the arrow keys.">
+            <rect x="-40" y="0" width="1280" height="450" fill="transparent"/>
+            <g id="tints" style="mix-blend-mode:multiply" fill="url(#t-brown)"><use href="#lens"/><use href="#lens" transform="translate(1200) scale(-1 1)"/></g>
+            <g fill="#3a1029"><use href="#half"/><use href="#half" transform="translate(1200) scale(-1 1)"/><path d="M520 128Q600 92 680 128V176Q600 136 520 176Z"/></g><g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5" opacity=".55"><path d="M60 66Q250 40 470 74"/><path d="M1140 66Q1000 46 880 56"/></g><g fill="#ffd98a"><circle cx="30" cy="92" r="6"/><circle cx="30" cy="114" r="6"/><circle cx="1170" cy="92" r="6"/><circle cx="1170" cy="114" r="6"/></g>
+            <rect class="focus-ring" x="-60" y="-10" width="1320" height="450" rx="60" fill="none" stroke="#fff" stroke-width="10" opacity="0"/>
+          </g>
+        </svg>
+      </div>
+      <div class="mx-auto flex max-w-[90rem] flex-col gap-6 px-4 pt-8 pb-16 sm:px-8 md:flex-row md:items-center md:justify-between md:pb-20 lg:px-12">
+        <div class="flex flex-wrap gap-2.5" role="group" aria-label="Lens colour">
+            <button type="button" class="swatch brown flex items-center gap-2.5 rounded-full bg-white/15 py-3 pr-5 pl-4 font-semibold text-white hover:bg-white/25" data-lens="brown" aria-pressed="true"><span class="chip h-5 w-7 ring-1 ring-white/50"></span>Brown fade</button>
+            <button type="button" class="swatch grey flex items-center gap-2.5 rounded-full bg-white/15 py-3 pr-5 pl-4 font-semibold text-white hover:bg-white/25" data-lens="grey" aria-pressed="false"><span class="chip h-5 w-7 ring-1 ring-white/50"></span>Grey fade</button>
+            <button type="button" class="swatch black flex items-center gap-2.5 rounded-full bg-white/15 py-3 pr-5 pl-4 font-semibold text-white hover:bg-white/25" data-lens="black" aria-pressed="false"><span class="chip h-5 w-7 ring-1 ring-white/50"></span>Solid black</button>
+            <button type="button" class="swatch rose flex items-center gap-2.5 rounded-full bg-white/15 py-3 pr-5 pl-4 font-semibold text-white hover:bg-white/25" data-lens="rose" aria-pressed="false"><span class="chip h-5 w-7 ring-1 ring-white/50"></span>Rose fade</button>
+        </div>
+        <a id="see" href="#frames" class="self-start whitespace-nowrap rounded-full bg-marigold px-7 py-4 font-semibold text-aubergine hover:bg-white">See 5 brown fade frames</a>
+      </div>
+    </section>
+
+    <!-- order -->
+    <section id="order" class="bg-satin">
+      <div class="mx-auto grid max-w-[90rem] gap-12 px-4 py-20 sm:px-8 md:py-32 lg:grid-cols-2 lg:gap-20 lg:px-12">
+        <div>
+          <h2 class="display text-[clamp(2rem,11vw,5rem)] lg:text-[min(6.2vw,6rem)]">Send the code, get the frame</h2>
+          <p lang="bn" class="mt-6 text-2xl font-semibold md:text-3xl">কোড পাঠিয়ে অর্ডার করুন</p>
+          <p class="mt-6 max-w-[44ch]">Message us at any hour. Ask about price, stock and delivery to your area before you decide.</p>
+          <p class="mt-8">Rather talk?<br><a href="tel:+8801908114040" class="text-3xl font-extrabold whitespace-nowrap underline decoration-marigold decoration-4 underline-offset-8 font-stretch-expanded sm:text-4xl">01908-114040</a></p>
+        </div>
+        <div class="lens-shape bg-white p-5 pb-10 sm:p-9 sm:pb-14">
+          <h3 class="text-2xl font-bold">Your message</h3>
+          <ul id="picks" class="mt-4 flex flex-wrap gap-2.5"></ul>
+          <p id="empty" class="mt-4 text-plum">No frames picked yet. <a href="#frames" class="font-semibold text-aubergine underline underline-offset-4">Choose a frame</a> and its code lands here.</p>
+          <label for="msg" class="mt-6 block font-semibold">Edit it before you send</label>
+          <textarea id="msg" rows="5" class="mt-2 block w-full resize-y rounded-xl border-2 border-satin bg-blush p-4 text-lg leading-snug focus:border-aubergine focus:outline-none"></textarea>
+          <div class="mt-5 flex flex-col gap-3 sm:flex-row">
+            <a id="send" href="https://m.me/100087104097444" target="_blank" rel="noopener" class="flex-1 rounded-full bg-aubergine px-6 py-4 text-center font-semibold text-white hover:bg-plum">Message on Messenger</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="on-dark bg-aubergine pb-28 text-white md:pb-0">
+    <div class="mx-auto flex max-w-[90rem] flex-col gap-8 px-4 py-14 sm:px-8 md:flex-row md:items-end md:justify-between lg:px-12">
+      <div><p class="text-3xl font-extrabold font-stretch-expanded">Style Secrets 2.0</p><p class="mt-2 text-satin">Sunglasses and eyewear for women<br>Narayanganj, Bangladesh</p></div>
+      <div class="flex flex-wrap gap-x-8 gap-y-3 font-semibold"><a class="py-2 underline-offset-8 hover:underline" href="https://www.facebook.com/profile.php?id=100087104097444" target="_blank" rel="noopener">Facebook</a><a class="py-2 underline-offset-8 hover:underline" href="tel:+8801908114040">01908-114040</a><a class="py-2 underline-offset-8 hover:underline" href="#top">Back to top</a></div>
+    </div>
+  </footer>
+
+  <!-- phone only: appears once something is picked -->
+  <div id="dock" class="dock fixed inset-x-3 bottom-3 z-30 md:hidden" style="padding-bottom:env(safe-area-inset-bottom)">
+    <a href="#order" class="flex items-center justify-between rounded-full bg-marigold py-4 pr-6 pl-6 font-bold shadow-[0_6px_0_#3a1029]"><span id="dockText"></span><span>Send codes</span></a>
+  </div>
+  <div id="toast" role="status" class="toast fixed bottom-24 left-1/2 z-[60] w-max max-w-[90vw] rounded-full bg-aubergine px-6 py-3.5 font-semibold text-white ring-2 ring-white md:bottom-8"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
